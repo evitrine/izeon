@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quem Somos | Izeon Tecnologia, Desenvolvimento</title>
+  <meta name="description" content="Conheça a Izeon Tecnologia, empresa de desenvolvimento de sites, sistemas, e-commerce e aplicativos fundada em 2022 em Monte Belo (MG).">
+  <link rel="canonical" href="https://izeon.com.br/quem-somos">
+
+  <meta property="og:title" content="Quem Somos | Izeon Tecnologia, Desenvolvimento">
+  <meta property="og:description" content="Conheça a Izeon Tecnologia, empresa de desenvolvimento de sites, sistemas, e-commerce e aplicativos fundada em 2022 em Monte Belo (MG).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://izeon.com.br/quem-somos">
+  <meta property="og:image" content="https://izeon.com.br/assets/images/banner.webp">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "Quem Somos - Izeon Tecnologia",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "Izeon Tecnologia",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Monte Belo",
+        "addressRegion": "MG",
+        "addressCountry": "BR"
+      },
+      "areaServed": ["Monte Belo", "Sul de Minas", "Brasil"]
+    },
+    "description": "Empresa de desenvolvimento de sites, sistemas, e-commerce e aplicativos fundada em 2022 em Monte Belo (MG)."
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .nav-list { gap: 20px; }
+    .nav-link { font-size: 0.8125rem; }
+    .service-container { padding: 80px 0 60px; max-width: 960px; margin: 0 auto; }
+    .service-header { margin-bottom: 40px; }
+    .breadcrumb { font-size: 0.875rem; color: #9ea3b4; margin-bottom: 16px; }
+    .breadcrumb a { color: var(--color-orange-primary); }
+    .service-title { font-size: 2.75rem; font-weight: 800; color: #fff; line-height: 1.2; margin-bottom: 20px; }
+    .service-subtitle { font-size: 1.125rem; color: #9ea3b4; line-height: 1.6; margin-bottom: 28px; }
+    .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 24px; }
+
+    .service-body h2 { font-size: 1.85rem; color: #fff; margin-top: 50px; margin-bottom: 20px; font-weight: 700; }
+    .service-body p { font-size: 1.05rem; color: #b0b5c6; line-height: 1.7; margin-bottom: 20px; }
+
+    /* Mission & Vision Grid */
+    .mission-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 30px;
+      margin-bottom: 40px;
+    }
+    .mission-card {
+      background: linear-gradient(135deg, rgba(255, 94, 0, 0.08) 0%, rgba(18, 20, 26, 0.8) 100%);
+      border: 1px solid rgba(255, 94, 0, 0.25);
+      border-radius: 14px;
+      padding: 28px;
+    }
+    .mission-card h3 {
+      font-size: 1.25rem;
+      color: #fff;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    .mission-card p {
+      font-size: 1rem;
+      color: #b0b5c6;
+      margin-bottom: 0;
+      line-height: 1.7;
+    }
+
+    /* Included Grid (What we do) */
+    .included-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 30px;
+      margin-bottom: 40px;
+    }
+    .included-card {
+      background: rgba(18, 20, 26, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 24px;
+      transition: var(--transition-smooth);
+    }
+    .included-card:hover {
+      border-color: rgba(255, 94, 0, 0.4);
+      transform: translateY(-3px);
+    }
+    .included-card h3 {
+      font-size: 1.15rem;
+      color: #fff;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+    .included-card p {
+      font-size: 0.95rem;
+      color: #9ea3b4;
+      margin-bottom: 0;
+      line-height: 1.6;
+    }
+
+    /* Steps List (How we work) */
+    .steps-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+      margin-bottom: 40px;
+    }
+    .step-card {
+      background: rgba(18, 20, 26, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .step-number {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--color-orange-primary);
+      margin-bottom: 12px;
+    }
+    .step-card h3 {
+      font-size: 1.1rem;
+      color: #fff;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    .step-card p {
+      font-size: 0.93rem;
+      color: #9ea3b4;
+      margin-bottom: 0;
+    }
+
+    /* CTA Bottom Banner */
+    .cta-banner {
+      background-image: url('assets/images/fundo_card.jpg');
+      background-size: cover;
+      background-position: center;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 94, 0, 0.3);
+      padding: 40px 32px;
+      margin-top: 60px;
+      text-align: center;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+    }
+    .cta-banner h2 {
+      font-size: 2rem;
+      color: #fff;
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+    .cta-banner p {
+      font-size: 1.05rem;
+      color: #b0b5c6;
+      margin-bottom: 24px;
+    }
+
+    .other-services { margin-top: 60px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 40px; }
+    .other-services h3 { font-size: 1.25rem; color: #fff; margin-bottom: 20px; }
+    .service-links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+    .service-link-card { background: rgba(18,20,26,0.75); border: 1px solid rgba(255,255,255,0.08); padding: 20px; border-radius: 12px; display: block; font-weight: 600; color: #fff; }
+    .service-link-card:hover { border-color: var(--color-orange-primary); }
+
+    @media (max-width: 768px) {
+      .service-title { font-size: 2.1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo-link" title="IZEON Tecnologia">
+        <img src="assets/images/izeon_logo.png" alt="IZEON Tecnologia" class="logo-img">
+      </a>
+
+      <nav class="nav-menu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Início</a></li>
+          <li><a href="criacao-de-sites.html" class="nav-link">Criação de Sites</a></li>
+          <li><a href="desenvolvimento-web.html" class="nav-link">Desenvolvimento Web</a></li>
+          <li><a href="sistemas-personalizados.html" class="nav-link">Sistemas</a></li>
+          <li><a href="aplicativos.html" class="nav-link">Aplicativos</a></li>
+          <li><a href="quem-somos.html" class="nav-link active">Quem Somos</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a href="index.html#contato" class="btn btn-primary">
+          Fale Conosco
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container service-container">
+    <div class="breadcrumb">
+      <a href="index.html">Início</a> / <span>Quem Somos</span>
+    </div>
+
+    <div class="service-header">
+      <h1 class="service-title">Tecnologia feita para <span class="highlight-orange">resolver problemas reais</span></h1>
+      <p class="service-subtitle">A Izeon Tecnologia une conhecimento técnico, criatividade e compromisso para transformar ideias em soluções digitais que fazem diferença no dia a dia das empresas.</p>
+
+      <div class="hero-actions">
+        <a href="index.html#contato" class="btn btn-primary">
+          Fale conosco
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+        <a href="criacao-de-sites.html" class="btn btn-outline">
+          Conheça nossas soluções
+        </a>
+      </div>
+    </div>
+
+    <div class="service-body">
+      <h2>Quem somos</h2>
+      <p>Somos uma empresa de tecnologia com sede em Monte Belo, atuando no Sul de Minas e em todo o Brasil. Desenvolvemos sites, automações, lojas virtuais, sistemas personalizados e aplicativos para negócios que querem crescer com mais organização, presença digital e eficiência.</p>
+      <p>Acreditamos que boa tecnologia é a que simplifica: resolve um problema, cabe na rotina de quem usa e entrega resultado que dá para medir.</p>
+
+      <h2>Nossa história</h2>
+      <p>A Izeon Tecnologia foi fundada em 2022, em Monte Belo (MG). Desde o início, já desenvolvemos em diversas áreas: automações, jogos, aplicativos, sistemas web e desktop...</p>
+      <p>Essa experiência nos ensinou a olhar primeiro para o problema de cada cliente e só depois escolher a tecnologia. Hoje, além dos projetos sob medida, desenvolvemos e administramos o E-Vitrine, uma plataforma de marketplace e ERP local.</p>
+
+      <div class="mission-grid">
+        <div class="mission-card">
+          <h3>Missão</h3>
+          <p>Desenvolver soluções digitais que ajudem empresas a crescer, com qualidade técnica, clareza e atendimento próximo.</p>
+        </div>
+        <div class="mission-card">
+          <h3>Visão</h3>
+          <p>Ser uma parceira de tecnologia confiável, que entrega projetos de alto nível para negócios de qualquer porte.</p>
+        </div>
+      </div>
+
+      <h2>O que fazemos</h2>
+
+      <div class="included-grid">
+        <div class="included-card">
+          <h3>Criação de sites</h3>
+          <p>Sites institucionais e landing pages rápidos, seguros e otimizados para o Google.</p>
+        </div>
+        <div class="included-card">
+          <h3>Desenvolvimento web e e-commerce</h3>
+          <p>Plataformas web, portais corporativos e lojas virtuais com pagamento e frete integrados.</p>
+        </div>
+        <div class="included-card">
+          <h3>Sistemas personalizados</h3>
+          <p>ERPs, CRMs, portais e automações sob medida para a sua operação.</p>
+        </div>
+        <div class="included-card">
+          <h3>Aplicativos mobile</h3>
+          <p>Apps para Android e iOS, da ideia à publicação nas lojas oficiais.</p>
+        </div>
+      </div>
+
+      <h2>Como trabalhamos</h2>
+
+      <div class="steps-list">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <h3>Entendemos antes de construir</h3>
+          <p>Todo projeto começa com uma conversa sobre o seu negócio, seus objetivos e seus desafios.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <h3>Planejamos e validamos</h3>
+          <p>Você acompanha o escopo, o design e as entregas ao longo do projeto, sem surpresas no final.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <h3>Construímos com qualidade</h3>
+          <p>Código limpo, segurança, desempenho e boas práticas em tudo o que desenvolvemos.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">04</div>
+          <h3>Acompanhamos depois da entrega</h3>
+          <p>Suporte, manutenção e evolução para a solução continuar acompanhando o seu crescimento.</p>
+        </div>
+      </div>
+
+      <div class="cta-banner">
+        <h2>Vamos construir algo incrível juntos?</h2>
+        <p>Entre em contato e descubra como a Izeon Tecnologia pode ajudar o seu projeto.</p>
+        <a href="index.html#contato" class="btn btn-primary">
+          Fale conosco
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <div class="other-services">
+        <h3>Explore nossas soluções</h3>
+        <div class="service-links-grid">
+          <a href="criacao-de-sites.html" class="service-link-card">Criação de Sites →</a>
+          <a href="desenvolvimento-web.html" class="service-link-card">Desenvolvimento Web →</a>
+          <a href="sistemas-personalizados.html" class="service-link-card">Sistemas Personalizados →</a>
+          <a href="aplicativos.html" class="service-link-card">Aplicativos Mobile →</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <img src="assets/images/izeon_logo.png" alt="Izeon Tecnologia" style="height: 36px; margin-bottom: 12px;">
+          <p>
+            Transformando ideias em soluções digitais de alta performance.<br>
+            Especialistas em desenvolvimento web, sites profissionais,<br>
+            sistemas e aplicativos.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="criacao-de-sites.html">Criação de Sites</a></li>
+            <li><a href="desenvolvimento-web.html">Desenvolvimento Web</a></li>
+            <li><a href="sistemas-personalizados.html">Sistemas Personalizados</a></li>
+            <li><a href="aplicativos.html">Aplicativos Mobile</a></li>
+            <li><a href="quem-somos.html">Quem Somos</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <p>Monte Belo - MG | Sul de Minas<br>Brasil</p>
+          <p style="margin-top: 12px;"><a href="mailto:contato@izeon.com.br" style="color: var(--color-orange-primary);">contato@izeon.com.br</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Izeon Tecnologia. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

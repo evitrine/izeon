@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desenvolvimento Web e Lojas Virtuais | Izeon Tecnologia</title>
+  <meta name="description" content="Sistemas web sob medida, portais corporativos e e-commerce rápidos, seguros e integrados a pagamento e frete. Atendemos em todo o Brasil.">
+  <link rel="canonical" href="https://izeon.com.br/desenvolvimento-web">
+
+  <meta property="og:title" content="Desenvolvimento Web e Lojas Virtuais | Izeon Tecnologia">
+  <meta property="og:description" content="Sistemas web sob medida, portais corporativos e e-commerce rápidos, seguros e integrados a pagamento e frete. Atendemos em todo o Brasil.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://izeon.com.br/desenvolvimento-web">
+  <meta property="og:image" content="https://izeon.com.br/assets/images/banner.webp">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Desenvolvimento Web e Lojas Virtuais",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "Izeon Tecnologia",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Monte Belo",
+        "addressRegion": "MG",
+        "addressCountry": "BR"
+      },
+      "areaServed": ["Monte Belo", "Sul de Minas", "Brasil"]
+    },
+    "description": "Sistemas web sob medida, portais corporativos e e-commerce rápidos, seguros e integrados a pagamento e frete."
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .nav-list { gap: 20px; }
+    .nav-link { font-size: 0.8125rem; }
+    .service-container { padding: 80px 0 60px; max-width: 960px; margin: 0 auto; }
+    .service-header { margin-bottom: 40px; }
+    .breadcrumb { font-size: 0.875rem; color: #9ea3b4; margin-bottom: 16px; }
+    .breadcrumb a { color: var(--color-orange-primary); }
+    .service-title { font-size: 2.75rem; font-weight: 800; color: #fff; line-height: 1.2; margin-bottom: 20px; }
+    .service-subtitle { font-size: 1.125rem; color: #9ea3b4; line-height: 1.6; margin-bottom: 28px; }
+    .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 24px; }
+
+    .service-body h2 { font-size: 1.85rem; color: #fff; margin-top: 50px; margin-bottom: 20px; font-weight: 700; }
+    .service-body p { font-size: 1.05rem; color: #b0b5c6; line-height: 1.7; margin-bottom: 20px; }
+
+    /* Included Grid */
+    .included-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 30px;
+      margin-bottom: 40px;
+    }
+    .included-card {
+      background: rgba(18, 20, 26, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 24px;
+      transition: var(--transition-smooth);
+    }
+    .included-card:hover {
+      border-color: rgba(255, 94, 0, 0.4);
+      transform: translateY(-3px);
+    }
+    .included-card h3 {
+      font-size: 1.15rem;
+      color: #fff;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+    .included-card p {
+      font-size: 0.95rem;
+      color: #9ea3b4;
+      margin-bottom: 0;
+      line-height: 1.6;
+    }
+
+    /* Steps List */
+    .steps-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+      margin-bottom: 40px;
+    }
+    .step-card {
+      background: rgba(18, 20, 26, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .step-number {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--color-orange-primary);
+      margin-bottom: 12px;
+    }
+    .step-card h3 {
+      font-size: 1.1rem;
+      color: #fff;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    .step-card p {
+      font-size: 0.93rem;
+      color: #9ea3b4;
+      margin-bottom: 0;
+    }
+
+    /* FAQ List */
+    .faq-list {
+      margin-top: 24px;
+      margin-bottom: 40px;
+    }
+    .faq-item {
+      background: rgba(18, 20, 26, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+    .faq-item h3 {
+      font-size: 1.1rem;
+      color: #fff;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    .faq-item p {
+      font-size: 0.95rem;
+      color: #9ea3b4;
+      margin-bottom: 0;
+    }
+
+    /* Target Audience box */
+    .audience-box {
+      background: linear-gradient(135deg, rgba(255, 94, 0, 0.08) 0%, rgba(18, 20, 26, 0.8) 100%);
+      border: 1px solid rgba(255, 94, 0, 0.25);
+      border-radius: 14px;
+      padding: 28px;
+      margin-top: 30px;
+      margin-bottom: 40px;
+    }
+    .audience-box p {
+      color: #fff;
+      font-size: 1.05rem;
+      margin-bottom: 0;
+      line-height: 1.7;
+    }
+
+    /* CTA Bottom Banner */
+    .cta-banner {
+      background-image: url('assets/images/fundo_card.jpg');
+      background-size: cover;
+      background-position: center;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 94, 0, 0.3);
+      padding: 40px 32px;
+      margin-top: 60px;
+      text-align: center;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+    }
+    .cta-banner h2 {
+      font-size: 2rem;
+      color: #fff;
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+    .cta-banner p {
+      font-size: 1.05rem;
+      color: #b0b5c6;
+      margin-bottom: 24px;
+    }
+
+    .other-services { margin-top: 60px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 40px; }
+    .other-services h3 { font-size: 1.25rem; color: #fff; margin-bottom: 20px; }
+    .service-links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+    .service-link-card { background: rgba(18,20,26,0.75); border: 1px solid rgba(255,255,255,0.08); padding: 20px; border-radius: 12px; display: block; font-weight: 600; color: #fff; }
+    .service-link-card:hover { border-color: var(--color-orange-primary); }
+
+    @media (max-width: 768px) {
+      .service-title { font-size: 2.1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo-link" title="IZEON Tecnologia">
+        <img src="assets/images/izeon_logo.png" alt="IZEON Tecnologia" class="logo-img">
+      </a>
+
+      <nav class="nav-menu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Início</a></li>
+          <li><a href="criacao-de-sites.html" class="nav-link">Criação de Sites</a></li>
+          <li><a href="desenvolvimento-web.html" class="nav-link active">Desenvolvimento Web</a></li>
+          <li><a href="sistemas-personalizados.html" class="nav-link">Sistemas</a></li>
+          <li><a href="aplicativos.html" class="nav-link">Aplicativos</a></li>
+          <li><a href="quem-somos.html" class="nav-link">Quem Somos</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a href="index.html#contato" class="btn btn-primary">
+          Fale Conosco
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container service-container">
+    <div class="breadcrumb">
+      <a href="index.html">Início</a> / <span>Desenvolvimento Web e E-commerce</span>
+    </div>
+
+    <div class="service-header">
+      <h1 class="service-title">Desenvolvimento web e lojas virtuais que sustentam o <span class="highlight-orange">crescimento do seu negócio</span></h1>
+      <p class="service-subtitle">Construímos sistemas web sob medida, portais corporativos e lojas virtuais de alta performance, com foco em segurança, escalabilidade e resultado.</p>
+
+      <div class="hero-actions">
+        <a href="index.html#contato" class="btn btn-primary">
+          Solicitar orçamento
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+        <a href="#como-trabalhamos" class="btn btn-outline">
+          Ver soluções
+        </a>
+      </div>
+    </div>
+
+    <div class="service-body">
+      <h2>Quando um site simples já não basta</h2>
+      <p>Conforme o negócio cresce, aparecem processos manuais, planilhas espalhadas, sistemas que não conversam entre si e clientes que esperam atendimento online. Nessa hora, a solução é uma aplicação web feita para a sua operação.</p>
+      <p>Desenvolvemos plataformas que automatizam rotinas, integram sistemas já existentes e oferecem uma experiência fluida para quem usa, seja a sua equipe, seja o seu cliente.</p>
+
+      <h2>Desenvolvimento web sob medida</h2>
+
+      <div class="included-grid">
+        <div class="included-card">
+          <h3>Arquitetura sólida e escalável</h3>
+          <p>Projeto estruturado desde o início para crescer sem precisar ser refeito, com código limpo e organizado.</p>
+        </div>
+        <div class="included-card">
+          <h3>Integrações</h3>
+          <p>Conexão com APIs de terceiros, serviços em nuvem e sistemas que a empresa já utiliza, inclusive soluções legadas.</p>
+        </div>
+        <div class="included-card">
+          <h3>Painéis administrativos personalizados</h3>
+          <p>Áreas de gestão intuitivas, desenhadas para a rotina do seu time, com controle de acessos e relatórios.</p>
+        </div>
+        <div class="included-card">
+          <h3>Segurança e LGPD</h3>
+          <p>Boas práticas de proteção de dados, controle de permissões e adequação às exigências da Lei Geral de Proteção de Dados.</p>
+        </div>
+        <div class="included-card">
+          <h3>Performance e SEO técnico</h3>
+          <p>Carregamento rápido e estrutura otimizada para os mecanismos de busca, quando o projeto é público.</p>
+        </div>
+      </div>
+
+      <h2>Lojas virtuais e e-commerce</h2>
+      <p>Venda seus produtos a qualquer hora com uma loja rápida, segura e preparada para converter visitantes em compradores.</p>
+
+      <div class="included-grid">
+        <div class="included-card">
+          <h3>Gestão completa de produtos, estoque e pedidos</h3>
+          <p>Controle centralizado da operação, do cadastro ao acompanhamento da entrega.</p>
+        </div>
+        <div class="included-card">
+          <h3>Pagamentos integrados</h3>
+          <p>Pix, cartão de crédito e boleto, com os principais meios de pagamento do mercado.</p>
+        </div>
+        <div class="included-card">
+          <h3>Cálculo de frete automático</h3>
+          <p>Integração com transportadoras e Correios para cotação em tempo real no carrinho.</p>
+        </div>
+        <div class="included-card">
+          <h3>Experiência mobile em primeiro lugar</h3>
+          <p>Layout responsivo e checkout simplificado, pensados para quem compra pelo celular.</p>
+        </div>
+        <div class="included-card">
+          <h3>SEO para e-commerce</h3>
+          <p>Páginas de produto e categoria estruturadas, dados estruturados e URLs amigáveis para ganhar visibilidade nas buscas.</p>
+        </div>
+      </div>
+
+      <h2 id="como-trabalhamos">Como trabalhamos</h2>
+
+      <div class="steps-list">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <h3>Levantamento de requisitos</h3>
+          <p>Entendemos seus processos, objetivos e necessidades antes de definir qualquer solução.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <h3>Planejamento e prototipação</h3>
+          <p>Desenhamos a arquitetura, as telas e os fluxos principais para validação.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <h3>Desenvolvimento em etapas</h3>
+          <p>Entregas parciais para você acompanhar a evolução e ajustar o que for preciso.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">04</div>
+          <h3>Testes e lançamento</h3>
+          <p>Validamos funcionalidades, segurança e desempenho antes de publicar.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">05</div>
+          <h3>Suporte e evolução</h3>
+          <p>Acompanhamos o projeto depois do lançamento, com manutenção e novas funcionalidades.</p>
+        </div>
+      </div>
+
+      <h2>Para quem desenvolvemos</h2>
+
+      <div class="audience-box">
+        <p>Empresas que precisam organizar processos, indústrias e prestadores de serviços que querem um sistema próprio, e lojistas que vão começar ou ampliar as vendas online.</p>
+      </div>
+
+      <h2>Perguntas frequentes</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Qual a diferença entre um site e um sistema web?</h3>
+          <p>O site apresenta sua empresa. O sistema web executa funções, como cadastros, pedidos, painéis e automações. Muitos projetos combinam os dois.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Vocês integram com sistemas que já utilizo?</h3>
+          <p>Avaliamos cada caso. Se o sistema oferece API ou outro meio de integração, em geral é possível conectar.</p>
+        </div>
+        <div class="faq-item">
+          <h3>A loja virtual já vem com pagamento e frete?</h3>
+          <p>Sim, com integração aos principais meios de pagamento e à cotação automática de frete. Os gateways e transportadoras são definidos junto com você.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Quem cuida da hospedagem e da manutenção?</h3>
+          <p>Orientamos a melhor estrutura para o projeto e podemos acompanhar a manutenção depois do lançamento.</p>
+        </div>
+      </div>
+
+      <div class="cta-banner">
+        <h2>Vamos desenhar a solução ideal para o seu negócio?</h2>
+        <p>Conte o que você precisa e receba uma proposta sem compromisso.</p>
+        <a href="index.html#contato" class="btn btn-primary">
+          Falar com a Izeon
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <div class="other-services">
+        <h3>Explore outras soluções da Izeon Tecnologia</h3>
+        <div class="service-links-grid">
+          <a href="criacao-de-sites.html" class="service-link-card">Criação de Sites →</a>
+          <a href="sistemas-personalizados.html" class="service-link-card">Sistemas Personalizados →</a>
+          <a href="aplicativos.html" class="service-link-card">Desenvolvimento de Aplicativos →</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <img src="assets/images/izeon_logo.png" alt="Izeon Tecnologia" style="height: 36px; margin-bottom: 12px;">
+          <p>
+            Transformando ideias em soluções digitais de alta performance.<br>
+            Especialistas em desenvolvimento web, sites profissionais,<br>
+            sistemas e aplicativos.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="criacao-de-sites.html">Criação de Sites</a></li>
+            <li><a href="desenvolvimento-web.html">Desenvolvimento Web</a></li>
+            <li><a href="sistemas-personalizados.html">Sistemas Personalizados</a></li>
+            <li><a href="aplicativos.html">Aplicativos Mobile</a></li>
+            <li><a href="quem-somos.html">Quem Somos</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <p>Monte Belo - MG | Sul de Minas<br>Brasil</p>
+          <p style="margin-top: 12px;"><a href="mailto:contato@izeon.com.br" style="color: var(--color-orange-primary);">contato@izeon.com.br</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Izeon Tecnologia. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
